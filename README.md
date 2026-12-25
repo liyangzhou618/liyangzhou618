@@ -4,7 +4,6 @@
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28" height="28" alt="挥手" />
   <img
     src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=30&duration=2800&pause=900&color=155E8A&center=true&vCenter=true&width=950&lines=AI+Product+Builder+%26+Pratice"
     alt="Typing introduction"
