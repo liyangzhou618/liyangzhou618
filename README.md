@@ -6,9 +6,13 @@
     src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=600&size=30&pause=900&color=155E8A&center=true&vCenter=true&width=950&lines=AI+Product+Builder+%26+Practice"
     alt="AI Product Builder %26 Practice"
   />
+</p>
+</div>
 
+## Tech Stack
 
-Most of my work sits across `DSH`, `GPT`, and `OCAR`, Focusing on systematic AI orchestration and the exploration of the boundaries of model capabilities.
+I use `DeepSeek Harness`, `ChatGPT`, and `Orca` to coordinate AI agents and explore the limits of each model.
+
 <p align="center">
   <img src="./stack.svg" width="588" alt="DeepSeek Harness, Grok Bot, ChatGPT, Orca, VS Code, Python, Swift, R" />
 </p>
