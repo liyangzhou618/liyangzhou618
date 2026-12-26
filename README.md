@@ -7,6 +7,8 @@
     alt="AI Product Builder %26 Practice"
   />
 
+
+Most of my work sits across `DSH`, `GPT`, and `OCAR`, Focusing on systematic AI orchestration and the exploration of the boundaries of model capabilities.
 <p align="center">
   <img src="./stack.svg" width="588" alt="DeepSeek Harness, Grok Bot, ChatGPT, Orca, VS Code, Python, Swift, R" />
 </p>
