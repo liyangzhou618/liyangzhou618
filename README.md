@@ -7,3 +7,6 @@
     alt="AI Product Builder %26 Practice"
   />
 
+<p align="center">
+  <img src="./stack.svg" width="588" alt="DeepSeek Harness, Grok Bot, ChatGPT, Orca, VS Code, Python, Swift, R" />
+</p>
