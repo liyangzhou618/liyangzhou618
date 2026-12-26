@@ -7,3 +7,11 @@
     alt="AI Product Builder %26 Practice"
   />
 </p>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" width="70" alt="R" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="70" alt="VS Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="70" alt="Python" />
+  <img src="https://raw.githubusercontent.com/stablyai/orca/main/resources/build/icon.png" width="70" alt="Orca" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" width="70" alt="ChatGPT" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" width="70" alt="Swift" />
+</p>
